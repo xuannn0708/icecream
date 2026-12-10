@@ -45,13 +45,15 @@
     </section>
         <div class="profile-detail">
             <?php
-                $select_profile = $conn->prepare("SELECT * FROM `users` WHERE id = ?");
-                $select_profile->execute([$user_id]);
-
-                if($select_profile->rowCount() > 0 ){
-                    $fetch_profile = $select_profile->fetch(PDO::FETCH_ASSOC);      
-                
-
+                $fetch_profile = null;
+                try {
+                    $select_profile = $conn->prepare("SELECT * FROM `users` WHERE id = ?");
+                    $select_profile->execute([$user_id]);
+                    $fetch_profile = $select_profile->fetch(PDO::FETCH_ASSOC);
+                } catch (PDOException $e) {
+                    error_log('Profile lookup unavailable: ' . $e->getMessage());
+                }
+                if ($fetch_profile) {
             ?>
             
             <img src="../upload_file/<?= $fetch_profile['image']; ?>"class="logo-img" width="120" height="120">
