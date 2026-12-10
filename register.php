@@ -8,44 +8,39 @@
        
     }
  
-    if(isset($_POST['submit'])){
-    $id = unique_id();
-    $name = $_POST['name'];
- 
- 
-    $email = $_POST['email'];
- 
-    $password = $_POST['password'];
- 
- 
-    $cpass = $_POST['cpass'];
- 
- 
-    $image = $_FILES['image']['name'];
- 
- 
- 
-    $ext = pathinfo($image, PATHINFO_EXTENSION);
-    $image_size = $_FILES['image']['name'];
-    $image_tmp_name = $_FILES['image']['tmp_name'];
-    $image_floder = '../upload_file/'.$image;
- 
-    $select_seller = $conn->prepare("SELECT * FROM users WHERE email = ?");
-    $select_seller->execute([$email]);
- 
-    if($select_seller->rowCount() > 0){
-        $warning_msg[] = 'Email Already Exist!';
-    }else{
-        if($password != $cpass){
-            $warning_msg[] = 'Confirm password not correct!';    
-        }else{
-            $insert_seller =  $conn->prepare("INSERT INTO users  (id, name, email, password, image) VALUES(?, ?, ?, ?, ?)");
-            $insert_seller->execute([$id, $name, $email, $cpass, $image]);
-            move_uploaded_file($image_tmp_name, $image_floder);
-            $success_msg[] = 'New User registered! Please login Now';  
+    if (isset($_POST['submit'])) {
+        try {
+            $id = unique_id();
+            $name = $_POST['name'];
+            $email = $_POST['email'];
+            $password = $_POST['password'];
+            $cpass = $_POST['cpass'];
+            $image = $_FILES['image']['name'];
+            $image_tmp_name = $_FILES['image']['tmp_name'];
+            $image_folder = __DIR__ . '/upload_file/' . basename($image);
+
+            $select_user = $conn->prepare('SELECT * FROM users WHERE email = ?');
+            $select_user->execute([$email]);
+
+            if ($select_user->rowCount() > 0) {
+                $warning_msg[] = 'Email already exists.';
+            } elseif ($password !== $cpass) {
+                $warning_msg[] = 'Confirm password does not match.';
+            } else {
+                $insert_user = $conn->prepare(
+                    'INSERT INTO users (id, name, email, password, image) VALUES (?, ?, ?, ?, ?)'
+                );
+                $insert_user->execute([$id, $name, $email, $cpass, $image]);
+                if (!move_uploaded_file($image_tmp_name, $image_folder)) {
+                    error_log('Registration succeeded but profile image upload failed.');
+                }
+                $success_msg[] = 'New user registered! Please login now.';
+            }
+        } catch (PDOException $e) {
+            error_log('Registration failed: ' . $e->getMessage());
+            $warning_msg[] = 'Registration could not be completed. The database schema does not match this shop app.';
         }
     }
-}
 ?>
  
  
