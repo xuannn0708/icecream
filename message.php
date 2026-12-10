@@ -77,7 +77,7 @@ if (isset($_POST['delete_message'])) {
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
     <!-- Custom JS -->
-    <script src="../js/user_script.js"></script>
+    <script src="user_script.js"></script>
     <?php include __DIR__ . '/alert.php'; ?>
 </body>
 </html>

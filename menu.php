@@ -113,7 +113,7 @@
  
 <!-- custom js link -->
 <?php include __DIR__ . '/footer.php';?>
-<script src="../js/user_script.js"></script>
+<script src="user_script.js"></script>
 <?php include __DIR__ . '/alert.php';?>
  
 </body>

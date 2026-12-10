@@ -122,7 +122,7 @@
 <!-- sweetalert cdn link -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 <!-- custom js link -->
-<script src="../js/admin_script.js"></script>
+<script src="admin_script.js"></script>
 <?php include __DIR__ . '/alert.php';?>
 </body>
 </html>
