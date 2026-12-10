@@ -142,7 +142,7 @@
                     <form action="" method="post">
                         <button type="submit" name="empty_cart" class="btn" onclick="return confirm('are you sure to empty your cart');">empty cart</button>
                     </form>
-                    <a href="../home/checkout.php" class="btn">proceed to checkout</a>
+                    <a href="checkout.php" class="btn">proceed to checkout</a>
                 </div>
             </div>
         

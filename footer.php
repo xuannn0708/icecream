@@ -43,7 +43,7 @@
             <p>We always provide ice cream lovers with a variety of flavors of ice cream. Buy ice cream through our website and don't let your favorites be buried.
             </p>
             <br>
-            <a href="../home/contact.php" class="btn">contact now</a>
+            <a href="contact.php" class="btn">contact now</a>
         </div>
         <div class="box"> 
             <h3>contact us</h3> 

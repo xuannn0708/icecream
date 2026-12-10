@@ -103,7 +103,7 @@
                     </div>
                     <div class="flex">
                         <input type="hidden" name ="qty" require min="1" value="1" max="99" maxlength="2" class="qty">
-                        <a href="../home/checkout.php?get_id=<?=$fetch_product['id'];?>" class="btn">buy now</a>
+                        <a href="checkout.php?get_id=<?=$fetch_product['id'];?>" class="btn">buy now</a>
                     </div>
 
                 </div>

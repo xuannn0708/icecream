@@ -3,7 +3,7 @@
 <header>
     <div class="header-contain">
         <div class="logo">
-            <a href="../home/home.php"><img src="../image/logo.jpg" width="130px"></a>
+            <a href="home.php"><img src="../image/logo.jpg" width="130px"></a>
         </div>
         <h2>Tasty Ice-Cream</h2>
         <div class="right">

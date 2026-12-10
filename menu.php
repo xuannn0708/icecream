@@ -68,7 +68,7 @@
                     <p class="price">price RM<?= $fetch_product['price'];?></p>
                     <input type="hidden" name="product_id" value="<?=$fetch_product['id'];?>">
                     <div class="flex-btn">
-                        <a href="../home/checkout.php?get_id=<?=$fetch_product["id"]?>" class="btn">buy now</a>
+                        <a href="checkout.php?get_id=<?=$fetch_product["id"]?>" class="btn">buy now</a>
                         <input type="number" name="qty" require min="1"value="1" max="99" maxlength="2" class="qty box">
                     </div>
                 </div>      

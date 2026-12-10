@@ -32,7 +32,7 @@
             <div class="slideBox active">
                 <div class="textBox">
                     <h1>We pride ourself on <br>Various Flavors</h1>
-                    <a href="../home/menu.php" class="btn">shop now</a>
+                    <a href="menu.php" class="btn">shop now</a>
                 </div>
                 <div class="imgBox">
                     <img src="../image/pro4.jpg">
@@ -41,7 +41,7 @@
                 <div class="slideBox">
                     <div class="textBox">
                         <h1>Cold food is <br>the best food</h1>
-                        <a href="../home/menu.php" class="btn">shop now</a>
+                        <a href="menu.php" class="btn">shop now</a>
                     </div>
                     <div class ="imgBox">
                         <img src="../image/slider.jpg">

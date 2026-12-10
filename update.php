@@ -112,7 +112,7 @@
             <h1>update profile</h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod<br>
             tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, </p>
-            <span> <a href="../home/home.php">home</a><i class="bx bx-right-arrow-alt"></i>update profile</span>
+            <span> <a href="home.php">home</a><i class="bx bx-right-arrow-alt"></i>update profile</span>
         </div>
     </div>
    
