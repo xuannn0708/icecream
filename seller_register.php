@@ -6,10 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Seller registeration page</title>
-    <link rel="stylesheet" type="text/css" href="../css/admin_style.css">
+    <link rel="stylesheet" type="text/css" href="css/admin_style.css">
     <!-- font awesome cdn link -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
 </head>
 <body>
    
@@ -17,7 +17,7 @@
             <form action="" method="post" enctype="multipart/form-data" class="register">
             <?php
 
-            include("../components/connect.php");
+            include("./connect.php");
             if(isset($_POST['submit'])){
             $id = unique_id();
             $name = $_POST['name'];
@@ -38,7 +38,7 @@
             $ext = pathinfo($image, PATHINFO_EXTENSION);
             $image_size = $_FILES['image']['name'];
             $image_tmp_name = $_FILES['image']['tmp_name'];
-            $image_floder = '../upload_file/'.$image;
+            $image_floder = 'upload_file/'.$image;
 
             $select_seller = $conn->prepare("SELECT * FROM sellers WHERE email = ?");
             $select_seller->execute([$email]);
@@ -135,7 +135,7 @@
 <!-- sweetalert cdn link -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 <!-- custom js link -->
-<script src="../js/javascript.js"></script>
-<?php include '../components/alert.php'?>
+<script src="js/javascript.js"></script>
+<?php include './alert.php'?>
 </body>
 </html>

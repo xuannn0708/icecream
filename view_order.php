@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include("./connect.php");
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -30,21 +30,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Order Detial</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <!-- font awesome cdn link -->
    
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
  
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>Order Detial</h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod<br>
             tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, </p>
-            <span> <a href="home.php">home</a><i class="bx bx-right-arrow-alt"></i>Order Detial</span>
+            <span> <a href="index.php">home</a><i class="bx bx-right-arrow-alt"></i>Order Detial</span>
         </div>
     </div>
 
@@ -70,7 +70,7 @@
             <div class="box">
                 <div class="col">
                     <p class="title"> <i class="bx bxs-calendar-alt"></i><?= $fetch_order ['date'];?></p>
-                    <img src="../upload_file/<?= $fetch_product['image']; ?>" class="image">
+                    <img src="upload_file/<?= $fetch_product['image']; ?>" class="image">
 <p class="price">RM<?= $fetch_product['price']; ?></p>
 <h3 class="name"><?= $fetch_product['name']; ?></h3>
 <p class="grand-total">total amount payable : <span>RM<?= $grand_total; ?> </span></p>
@@ -110,9 +110,9 @@ echo '<p class="empty">no order take placed yet</p>';
 <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
  
 <!-- custom js link -->
-<?php include('../components/footer.php')?>
-<script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include('./footer.php')?>
+<script src="js/user_script.js"></script>
+<?php include './alert.php'?>
  
 </body>
 </html>

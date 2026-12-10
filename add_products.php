@@ -1,6 +1,6 @@
 <?php
 
-    include("../components/connect.php");
+    include("./connect.php");
     if(isset($_COOKIE['seller_id'])){
         $seller_id = $_COOKIE['seller_id'];
     }else{
@@ -26,7 +26,7 @@
         $image = $_FILES['image']['name'];
         $image_size = $_FILES['image']['name'];
         $image_tmp_name = $_FILES['image']['tmp_name'];
-        $image_floder = '../upload_file/'.$image;
+        $image_floder = 'upload_file/'.$image;
 
         $select_image = $conn->prepare("SELECT * FROM product where image = ? AND seller_id = ?");
         $select_image->execute([$image,$seller_id]);
@@ -56,17 +56,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Add product page</title>
-    <link rel="stylesheet" type="text/css" href="../css/admin_style.css">
+    <link rel="stylesheet" type="text/css" href="css/admin_style.css">
     <!-- font awesome cdn link -->
     
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 </head>
 <body>
    
 
     <div class="main-container">
-        <?php include '../components/admin_header.php'; ?>
+        <?php include './admin_header.php'; ?>
         <section class="post-editor">
             <div class="heading">
                 <h1>Add Products</h1> 
@@ -109,7 +109,7 @@
 <!-- sweetalert cdn link -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 <!-- custom js link -->
-<script src="../js/admin_script.js"></script>
-<?php include '../components/alert.php'?>
+<script src="js/admin_script.js"></script>
+<?php include './alert.php'?>
 </body>
 </html>

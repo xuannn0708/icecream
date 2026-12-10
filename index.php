@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include("./connect.php");
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -17,34 +17,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - home page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <!-- font awesome cdn link -->
     
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <!-- slider -->
     <div class ="slider-container">
         <div class="slider">
             <div class="slideBox active">
                 <div class="textBox">
                     <h1>We pride ourself on <br>Various Flavors</h1>
-                    <a href="../home/menu.php" class="btn">shop now</a>
+                    <a href="menu.php" class="btn">shop now</a>
                 </div>
                 <div class="imgBox">
-                    <img src="../image/pro4.jpg">
+                    <img src="image/pro4.jpg">
                 </div>
             </div>
                 <div class="slideBox">
                     <div class="textBox">
                         <h1>Cold food is <br>the best food</h1>
-                        <a href="../home/menu.php" class="btn">shop now</a>
+                        <a href="menu.php" class="btn">shop now</a>
                     </div>
                     <div class ="imgBox">
-                        <img src="../image/slider.jpg">
+                        <img src="image/slider.jpg">
                     </div>
                 </div>
             </div>
@@ -62,7 +62,7 @@
                 <div class="box">
                     <div class="icon">
                         <div class="icon-box">
-                            <img src="../image/services(0).png" class="img1">
+                            <img src="image/services(0).png" class="img1">
 
                         </div>
                     </div>
@@ -75,7 +75,7 @@
             <div class="box">
                     <div class="icon">
                         <div class="icon-box">
-                            <img src="../image/services(5).png" class="img1"><!---->
+                            <img src="image/services(5).png" class="img1"><!---->
                         </div>
                     </div>
                 <div class="detail">
@@ -87,7 +87,7 @@
             <div class="box">
                     <div class="icon">
                         <div class="icon-box">
-                            <img src="../image/services(2).png" class="img1"><!---->
+                            <img src="image/services(2).png" class="img1"><!---->
                         </div>
                     </div>
                 <div class="detail">
@@ -107,29 +107,29 @@
 
         <div class="box-container">
             <div class="box">
-                <img src="../image/pro1.png">
+                <img src="image/pro1.png">
                 <a href="menu.php" class="btn">Chocolate</a>
             </div>
 
             <div class="box">
-                <img src="../image/pro1.png">
+                <img src="image/pro1.png">
                 <a href="menu.php" class="btn">Coconut</a>
             </div>
 
             <div class="box">
-                <img src="../image/pro1.png">
+                <img src="image/pro1.png">
                 <a href="menu.php" class="btn">corn</a>
             </div>
 
             <div class="box">
-                <img src="../image/pro1.png">
+                <img src="image/pro1.png">
                  <a href="menu.php" class="btn">Strawberry</a>
             </div>
         </div>
     </div>
 
     <!-- promotion -->
-        <img src="../image/slider.jpg"  class="menu-banner">
+        <img src="image/slider.jpg"  class="menu-banner">
         <div class="promotion">
             <div class="heading">
             <span>Get Promotion !!!</span>
@@ -138,7 +138,7 @@
 
         <div class="box-container">
             <div class="box">
-            <img src="../image/vanina.jpg">
+            <img src="image/vanina.jpg">
             <div class="detail">
                 <h1>Natural sweetness</h1>
                 <h2>Vaninna</h2>
@@ -146,7 +146,7 @@
         </div>
 
             <div class="box">
-                <img src="../image/matcha.jpg">
+                <img src="image/matcha.jpg">
                 <div class="detail">
                     <h1>Natural sweetness</h1>
                     <h2>Matcha</h2>
@@ -154,7 +154,7 @@
             </div>
 
             <div class="box">
-                <img src="../image/strawberry.jpg">
+                <img src="image/strawberry.jpg">
                 <div class="detail">
                     <h1>Natural sweetness</h1>
                     <h2>Strawberry</h2>
@@ -171,7 +171,7 @@
         <div class="row">
             <div class="box-container">
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                         <h3>Fresh Ingredients, Every Time</h3>
                         <p>We use only the finest, locally sourced ingredients to craft every scoop</p>
@@ -179,7 +179,7 @@
                 </div>
 
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                         <h3>Crafted with Love</h3>
                         <p>Each batch of ice cream is made with care and passion by our expert team.</p>
@@ -187,17 +187,17 @@
                 </div>
                 
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                         <h3>Tailored to You </h3>
                         <p>Whether you love classic flavors or want something unique, we customize it just for you.</p>
                     </div>
                 </div>
             </div>
-                <img src="../image/banner.png" class="divider"> 
+                <img src="image/banner.png" class="divider"> 
                 <div class="box-container">
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                     <h3>Sustainable Practices</h3>
                         <p>We prioritize eco-friendly practices in sourcing, packaging, and serving to reduce our environmental impact.</p>
@@ -205,7 +205,7 @@
                 </div>
                 
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                     <h3>Committed to Quality </h3>
                         <p>We focus on delivering a delicious, premium ice cream experience that leaves you craving more.</p>
@@ -213,7 +213,7 @@
                 </div>
 
                 <div class="box">
-                    <img src="../image/icon0.jpeg" >
+                    <img src="image/icon0.jpeg" >
                     <div class="detail">
                    <h3>Fast & Efficient Service</h3>
                         <p>Our team works quickly to serve you, ensuring you get your treat fresh and fast.</p>
@@ -253,9 +253,9 @@
 <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
 <!-- custom js link -->
-<?php include'../components/footer.php'; ?>
-<script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include'./footer.php'; ?>
+<script src="js/user_script.js"></script>
+<?php include './alert.php'?>
 
 </body>
 </html>

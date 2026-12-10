@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include("./connect.php");
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -53,21 +53,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - User cart page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <!-- font awesome cdn link -->
    
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
  
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>Cart</h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod<br>
             tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, </p>
-            <span> <a href="home.php">home</a><i class="bx bx-right-arrow-alt"></i>Cart</span>
+            <span> <a href="index.php">home</a><i class="bx bx-right-arrow-alt"></i>Cart</span>
         </div>
     </div>
     <div class="products">
@@ -91,7 +91,7 @@
             <form action="" method="post" class="box <?php if($fetch_product['stock']== 0){echo 'disabled';};?>">
         
             <input type="hidden" name="cart_id" value="<?= $fetch_cart['id']; ?>">
-            <img src="../upload_file/<?= $fetch_product['image']; ?>" class="image">
+            <img src="upload_file/<?= $fetch_product['image']; ?>" class="image">
             <?php if($fetch_product['stock'] > 9){?>
                 <span class="stock" style="color:green;">In stock</span>
 
@@ -142,7 +142,7 @@
                     <form action="" method="post">
                         <button type="submit" name="empty_cart" class="btn" onclick="return confirm('are you sure to empty your cart');">empty cart</button>
                     </form>
-                    <a href="../home/checkout.php" class="btn">proceed to checkout</a>
+                    <a href="checkout.php" class="btn">proceed to checkout</a>
                 </div>
             </div>
         
@@ -159,9 +159,9 @@
 <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
  
 <!-- custom js link -->
-<?php include('../components/footer.php')?>
-<script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include('./footer.php')?>
+<script src="js/user_script.js"></script>
+<?php include './alert.php'?>
  
 </body>
 </html>

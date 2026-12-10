@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include("./connect.php");
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -17,16 +17,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - about us page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <!-- font awesome cdn link -->
     
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <!-- slider -->
     <div class="banner">
         <div class="detail">
@@ -35,7 +35,7 @@
         Our journey began with a simple dream—to create ice cream that not only satisfies cravings but also brings people together. Whether it’s our classic flavors or innovative creations, every batch is made with love, ensuring a delightful experience for all ages.
         From farm-fresh dairy to premium fruits, nuts, and chocolates, we take pride in sourcing the best ingredients to deliver an unforgettable taste. Whether you’re indulging in a childhood favorite or trying something new, we promise a moment of happiness in every scoop.
        Join us on this sweet adventure and experience the magic of Tasty Ice Cream — where every flavor is a celebration!</p>
-        <span><a href="home.php"><i class=""bx bx-right-arrow-alt></i>about us</a></span>
+        <span><a href="index.php"><i class=""bx bx-right-arrow-alt></i>about us</a></span>
     </div>
 </div>
 <div class="chef">
@@ -52,7 +52,7 @@
             </div>
         </div>
         <div class="box">
-            <img src="../image/separator.png" class="img">
+            <img src="image/separator.png" class="img">
         </div>
     </div>
 </div>
@@ -60,7 +60,7 @@
 <div class="story">
     <div class="heading">
         <h1>our story</h1>
-        <img src="../image/logo-Photoroom.png" alt="">
+        <img src="image/logo-Photoroom.png" alt="">
     </div>
     <p>At Tasty Ice Cream, our journey began with a simple love for all things sweet and creamy. What started as a small family passion for making homemade ice cream soon turned into a mission—to craft the most delightful frozen treats that bring people together. 
     <br>
@@ -82,21 +82,21 @@
     </div>
     <div class="box-container">
         <div class="box">
-            <img src="../image/an.jpg" class="img">
+            <img src="image/an.jpg" class="img">
             <div class="content">
                 <h2>TANG SHYE AN</h2>
                 <p>Coffee chef</p>
             </div>
         </div>
         <div class="box">
-            <img src="../image/yung.jpg" class="img">
+            <img src="image/yung.jpg" class="img">
             <div class="content">
                 <h2>LIM FU YUNG</h2>
                 <p>Pastry chef</p>
             </div>
         </div>
         <div class="box">
-            <img src="../image/michael.jpg" class="img" >
+            <img src="image/michael.jpg" class="img" >
             <div class="content">
                 <h2>Micheal LEE KAR SIANG</h2>
                 <p>Coffee chef</p>
@@ -108,7 +108,7 @@
     <div class="detail">
         <div class="heading">
             <h1>our standards</h1>
-            <img src="../image/logo-Photoroom.png">
+            <img src="image/logo-Photoroom.png">
         </div>
         <p>Milk ice cream: Must contain at least 5% milk fat by weight.</p>
         <i class="bx bxs-heart"></i>
@@ -127,11 +127,11 @@
         <div class="box">
         <div class="heading">
             <h1>our mission</h1>
-            <img src="../image/logo-Photoroom.png" alt="">
+            <img src="image/logo-Photoroom.png" alt="">
             </div>
             <div class="detail">
                 <div class ="img-box">
-                    <img src="../image/chocolate.jpg" alt="">
+                    <img src="image/chocolate.jpg" alt="">
                 </div>
                 <div>
                     <h2>mexicon chocolate</h2>
@@ -140,7 +140,7 @@
             </div>
             <div class="detail">
                 <div class ="img-box">
-                    <img src="../image/banner.png" alt="">
+                    <img src="image/banner.png" alt="">
                 </div>
                 <div>
                     <h2>Stawberry</h2>
@@ -149,7 +149,7 @@
             </div>
             <div class="detail">
                 <div class ="img-box">
-                    <img src="../image/vanina.jpg" alt="">
+                    <img src="image/vanina.jpg" alt="">
                 </div>
                 <div>
                     <h2>Vanila</h2>
@@ -158,7 +158,7 @@
             </div>    
             <div class="detail">
                 <div class ="img-box">
-                    <img src="../image/matcha.jpg" alt="">
+                    <img src="image/matcha.jpg" alt="">
                 </div>
                 <div>
                     <h2>Matcha</h2>
@@ -171,9 +171,9 @@
 
 
 <!-- custom js link -->
-<?php include '../components/footer.php'?>
-<script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include './footer.php'?>
+<script src="js/user_script.js"></script>
+<?php include './alert.php'?>
 
 </body>
 </html>

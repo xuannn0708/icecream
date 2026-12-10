@@ -1,9 +1,9 @@
 <header class="header">
     <section class="flex">
-        <a href="../home/home.php" class="logo"> <img src="../image/logo.jpg" width="130px"></a>
+        <a href="index.php" class="logo"> <img src="image/logo.jpg" width="130px"></a>
         <nav class="navbar">
             <ul>
-                <li><a href="home.php">Home</a></li>
+                <li><a href="index.php">Home</a></li>
                 <li><a href="about.php">About</a></li>
                 <li><a href="menu.php">Menu</a></li>
                 <li><a href="order.php">Order</a></li>
@@ -44,11 +44,11 @@
 
             ?>
             
-            <img src="../upload_file/<?= $fetch_profile['image']; ?>"class="logo-img" width="120" height="120">
+            <img src="upload_file/<?= $fetch_profile['image']; ?>"class="logo-img" width="120" height="120">
             <h3 style="margin-bottom: 1rem;"><?= $fetch_profile['name']; ?></h3>
             <div class="flex-btn">
-                <a href="../home/userprofile.php" class="btn">View profile</a>
-                <a href="../components/user_logout.php" onclick="return confirm('logout from this website');" class="btn">logout</a>
+                <a href="userprofile.php" class="btn">View profile</a>
+                <a href="./user_logout.php" onclick="return confirm('logout from this website');" class="btn">logout</a>
             </div>  
             <?php }else{ ?>
                 

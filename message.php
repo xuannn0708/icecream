@@ -1,5 +1,5 @@
 <?php
-include("../components/connect.php");
+include("./connect.php");
 
 if (isset($_COOKIE['user_id'])) {
     $user_id = $_COOKIE['user_id'];
@@ -24,18 +24,18 @@ if (isset($_POST['delete_message'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - User Messages</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <!-- Font Awesome CDN -->
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>My Messages</h1>
             <p>Here you can view or delete messages you've sent to us.</p>
-            <span><a href="home.php">home</a><i class="bx bx-right-arrow-alt"></i>Messages</span>
+            <span><a href="index.php">home</a><i class="bx bx-right-arrow-alt"></i>Messages</span>
         </div>
     </div>
 
@@ -71,13 +71,13 @@ if (isset($_POST['delete_message'])) {
         </div>
     </section>
 
-    <?php include '../components/footer.php'; ?>
+    <?php include './footer.php'; ?>
     <!-- SweetAlert CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
     <!-- Custom JS -->
-    <script src="../js/user_script.js"></script>
-    <?php include '../components/alert.php'; ?>
+    <script src="js/user_script.js"></script>
+    <?php include './alert.php'; ?>
 </body>
 </html>

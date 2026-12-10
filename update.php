@@ -1,6 +1,6 @@
 <?php
 
-    include("../components/connect.php");
+    include("./connect.php");
     if(isset($_COOKIE['seller_id'])){
         $seller_id = $_COOKIE['seller_id'];
     }else{
@@ -51,7 +51,7 @@
             $image = $_FILES['image']['name'];
             $ext = pathinfo($image, PATHINFO_EXTENSION);
             $image_tmp_name = $_FILES['image']['tmp_name'];
-            $image_folder = '../upload_file/' . $image;
+            $image_folder = 'upload_file/' . $image;
     
             if (move_uploaded_file($image_tmp_name, $image_folder)) {
                 $update_image = $conn->prepare("UPDATE sellers SET image = ? WHERE id = ?");
@@ -98,24 +98,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - update Profile page</title>
-    <link rel="stylesheet" type="text/css" href="../css/admin_style.css">
+    <link rel="stylesheet" type="text/css" href="css/admin_style.css">
     <!-- font awesome cdn link -->
     
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 </head>
 <body>
    
 
     <div class="main-container">
-        <?php include '../components/admin_header.php'?>
+        <?php include './admin_header.php'?>
          <section class="update-profile">
             <div class="heading">
                 <h1>update profile details</h1>
             </div>
             <form action="" method="post" enctype="multipart/form-data" class="register">
                 <div class="img-box">
-                    <img src="../upload_file/<?= $fetch_profile['image'];?>">
+                    <img src="upload_file/<?= $fetch_profile['image'];?>">
                 </div>
                 <div class="flex">
                     <div class="col">
@@ -162,7 +162,7 @@
 <!-- sweetalert cdn link -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 <!-- custom js link -->
-<script src="../js/admin_script.js"></script>
-<?php include '../components/alert.php'?>
+<script src="js/admin_script.js"></script>
+<?php include './alert.php'?>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include("./connect.php");
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -17,21 +17,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Order Page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css">
+    <link rel="stylesheet" type="text/css" href="css/user_style.css">
     <!-- font awesome cdn link -->
    
-    <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
+    <link rel="shortcut icon" href="image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
  
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include './user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>My Orders</h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod<br>
             tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, </p>
-            <span> <a href="home.php">home</a><i class="bx bx-right-arrow-alt"></i>My Orders</span>
+            <span> <a href="index.php">home</a><i class="bx bx-right-arrow-alt"></i>My Orders</span>
         </div>
     </div>
     <div class="orders">
@@ -54,7 +54,7 @@
             <div class="box" <?php if($fetch_orders['status'] == 'canceled') {echo 'style =
                 "border: 2px solid red"';} ?>>
                 <a href="view_order.php?get_id=<?= $fetch_orders['id']; ?>">
-                <img src="../upload_file/<?= $fetch_products['image'] ?>" class="image">
+                <img src="upload_file/<?= $fetch_products['image'] ?>" class="image">
                 <div class="content">
                     <p class="date"> <i class="bx bxs-calender-alt"></i> <?= $fetch_orders['date'];?></p>
 
@@ -85,9 +85,9 @@
 <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
  
 <!-- custom js link -->
-<?php include('../components/footer.php')?>
-<script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include('./footer.php')?>
+<script src="js/user_script.js"></script>
+<?php include './alert.php'?>
  
 </body>
 </html>

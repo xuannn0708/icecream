@@ -3,7 +3,7 @@
 <header>
     <div class="header-contain">
         <div class="logo">
-            <a href="../home/home.php"><img src="../image/logo.jpg" width="130px"></a>
+            <a href="index.php"><img src="image/logo.jpg" width="130px"></a>
         </div>
         <h2>Tasty Ice-Cream</h2>
         <div class="right">
@@ -21,11 +21,11 @@
     
             ?>
             <div class="profile">
-                <img src="../upload_file/<?= $fetch_profile['image']; ?>" class="logo-img" width="120" height="120">
+                <img src="upload_file/<?= $fetch_profile['image']; ?>" class="logo-img" width="120" height="120">
                 <p><?= $fetch_profile['name']; ?></p>
                 <div class="flex-btn">
                     <a href="profile.php" class="btn">profile</a>
-                    <a href="../components/admin_logout.php" onclick="return confirm('Logout from this website?');" class="btn">Logout</a>
+                    <a href="./admin_logout.php" onclick="return confirm('Logout from this website?');" class="btn">Logout</a>
                 </div>
             </div>
             <?php }?>
@@ -45,7 +45,7 @@
             }
         ?>       
         <div class="profile">      
-            <img src="../upload_file/<?= $fetch_profile['image']; ?>" class="logo-img" width="140" height="140">
+            <img src="upload_file/<?= $fetch_profile['image']; ?>" class="logo-img" width="140" height="140">
             <p><?= $fetch_profile['name']; ?></p>     
         </div>
         <hr>
@@ -56,7 +56,7 @@
                 <li><a href="add_products.php"><i class="fa-solid fa-shop"></i>Add Product</a></li>
                 <li><a href="view_product.php"><i class="fa-solid fa-square-caret-down"></i>View Product</a></li>
                 <li><a href="company.php"><i class="fa-solid fa-building"></i>Company</a></li>
-                <li><a href="../components/admin_logout.php" onclick="return confirm('Logout from this website?');"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+                <li><a href="./admin_logout.php" onclick="return confirm('Logout from this website?');"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
             </ul>
         </div>
         <hr>
