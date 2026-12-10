@@ -19,13 +19,7 @@
     }
 
     function unique_id(){
-        $chars = "0123456789";
-        $charLength = strlen($chars);
-        $randomString = '';
-        for($i=0; $i < 2; $i++){
-            $randomString.=$chars[mt_rand(0, $charLength - 1)];
-        }
-        return $randomString;
+        return bin2hex(random_bytes(10));
     }
 
    
