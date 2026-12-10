@@ -6,7 +6,7 @@
    
    try {
     $conn = new PDO(
-        "mysql:host=$host;dbname=$db_name;charset=utf8mb4",
+        "mysql:host=$host;port=20184;dbname=$db_name;charset=utf8mb4",
         $user_name,
         $user_password,
         [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
