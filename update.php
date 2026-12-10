@@ -1,5 +1,5 @@
 <?php
-    include '../components/connect.php';
+    include __DIR__ . '/connect.php';
  
     if (isset($_COOKIE['user_id'])) {
          $user_id = $_COOKIE['user_id'];
@@ -106,7 +106,7 @@
  
 </head>
 <body>
-    <?php include ('../components/user_header.php'); ?>
+    <?php include __DIR__ . '/user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>update profile</h1>
@@ -163,7 +163,7 @@
             </section>
        
  
-            <?php include '../components/footer.php'; ?>
+            <?php include __DIR__ . '/footer.php'; ?>
             <!-- sweetalert cdn link -->
            <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
            <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
@@ -171,6 +171,6 @@
            <!-- custom js link --->
            <script src="../js/user_script.js"></script>
            
-           <?php include '../components/alert.php'; ?>
+           <?php include __DIR__ . '/alert.php'; ?>
            </body>
            </html>

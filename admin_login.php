@@ -17,7 +17,7 @@
             <form action="" method="post" enctype="multipart/form-data" class="login">
 <?php
 
-    include("../components/connect.php");
+    include __DIR__ . '/connect.php';
     if(isset($_POST['submit'])){
     
         $email = $_POST['email'];
@@ -92,6 +92,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
 <!-- custom js link -->
 <script src="../js/javascript.js"></script>
-<?php include '../components/alert.php'?>
+<?php include __DIR__ . '/alert.php';?>
 </body>
 </html>

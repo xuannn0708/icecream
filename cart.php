@@ -1,5 +1,5 @@
 <?php
-     include("../components/connect.php");
+     include __DIR__ . '/connect.php';
      if(isset($_COOKIE['user_id'])){
         $user_id = $_COOKIE['user_id'];
     }else{
@@ -61,7 +61,7 @@
  
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include __DIR__ . '/user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>Cart</h1>
@@ -159,9 +159,9 @@
 <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
  
 <!-- custom js link -->
-<?php include('../components/footer.php')?>
+<?php include __DIR__ . '/footer.php';?>
 <script src="../js/user_script.js"></script>
-<?php include '../components/alert.php'?>
+<?php include __DIR__ . '/alert.php';?>
  
 </body>
 </html>

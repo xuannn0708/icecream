@@ -1,5 +1,5 @@
 <?php
-include("../components/connect.php");
+include __DIR__ . '/connect.php';
 
 if (isset($_COOKIE['user_id'])) {
     $user_id = $_COOKIE['user_id'];
@@ -30,7 +30,7 @@ if (isset($_POST['delete_message'])) {
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
 </head>
 <body>
-    <?php include '../components/user_header.php'; ?>
+    <?php include __DIR__ . '/user_header.php'; ?>
     <div class="banner">
         <div class="detail">
             <h1>My Messages</h1>
@@ -71,13 +71,13 @@ if (isset($_POST['delete_message'])) {
         </div>
     </section>
 
-    <?php include '../components/footer.php'; ?>
+    <?php include __DIR__ . '/footer.php'; ?>
     <!-- SweetAlert CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
     <!-- Custom JS -->
     <script src="../js/user_script.js"></script>
-    <?php include '../components/alert.php'; ?>
+    <?php include __DIR__ . '/alert.php'; ?>
 </body>
 </html>
