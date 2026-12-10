@@ -30,7 +30,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Contact Us page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css?v=2">
+    <link rel="stylesheet" type="text/css" href="user_style.css?v=2">
     <!-- font awesome cdn link -->
     <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">

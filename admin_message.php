@@ -34,7 +34,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - Seller message page</title>
-    <link rel="stylesheet" type="text/css" href="../css/admin_style.css">
+    <link rel="stylesheet" type="text/css" href="admin_style.css">
     <!-- font awesome cdn link -->
     
     <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">

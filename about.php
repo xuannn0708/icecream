@@ -17,7 +17,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Ice-Cream - about us page</title>
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css?v=2">
+    <link rel="stylesheet" type="text/css" href="user_style.css?v=2">
     <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <!-- font awesome cdn link -->
     

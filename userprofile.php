@@ -25,7 +25,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Blue Sky Summer - user profile page</title>
  
-    <link rel="stylesheet" type="text/css" href="../css/user_style.css?v=2">
+    <link rel="stylesheet" type="text/css" href="user_style.css?v=2">
      
  
     <link rel="shortcut icon" href="../image/logo.jpg" type="C:\xampp\htdocs\tasty_icecream_shop\image">
