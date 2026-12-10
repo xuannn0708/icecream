@@ -9,13 +9,23 @@
         header('location:login.php');
     }
  
-    $select_orders = $conn->prepare("SELECT * FROM `orders` WHERE user_id = ?");
-    $select_orders->execute([$user_id]);
-    $total_orders = $select_orders->rowCount();
- 
-    $select_message = $conn->prepare("SELECT * FROM `message` WHERE user_id = ?");
-    $select_message->execute([$user_id]);
-    $total_message = $select_message->rowCount();
+    $total_orders = 0;
+    try {
+        $select_orders = $conn->prepare("SELECT * FROM `orders` WHERE user_id = ?");
+        $select_orders->execute([$user_id]);
+        $total_orders = $select_orders->rowCount();
+    } catch (PDOException $e) {
+        error_log('Order count unavailable: ' . $e->getMessage());
+    }
+
+    $total_message = 0;
+    try {
+        $select_message = $conn->prepare("SELECT * FROM `messages` WHERE user_id = ?");
+        $select_message->execute([$user_id]);
+        $total_message = $select_message->rowCount();
+    } catch (PDOException $e) {
+        error_log('Message count unavailable: ' . $e->getMessage());
+    }
  ?>
  
  <!DOCTYPE html>
