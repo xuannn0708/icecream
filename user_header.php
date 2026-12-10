@@ -19,15 +19,25 @@
             <div class="fa-solid fa-magnifying-glass" id="search-btn"></div>
 
             <?php
-            $count_wishlist_item = $conn->prepare("SELECT * FROM wishlist WHERE user_id = ?");
-            $count_wishlist_item->execute([$user_id]);
-            $total_wishlist_items = $count_wishlist_item->rowCount();
+            $total_wishlist_items = 0;
+            try {
+                $count_wishlist_item = $conn->prepare("SELECT * FROM wishlist WHERE user_id = ?");
+                $count_wishlist_item->execute([$user_id]);
+                $total_wishlist_items = $count_wishlist_item->rowCount();
+            } catch (PDOException $e) {
+                error_log('Wishlist count unavailable: ' . $e->getMessage());
+            }
             ?>
             <a href="wishlist.php"><i class="bx bx-heart"></i><sup><?=$total_wishlist_items;?></sup></a>
         <?php
-            $count_cart_item = $conn->prepare("SELECT * FROM cart WHERE user_id = ?");
-            $count_cart_item->execute([$user_id]);
-            $total_cart_items = $count_cart_item->rowCount();
+            $total_cart_items = 0;
+            try {
+                $count_cart_item = $conn->prepare("SELECT * FROM cart WHERE user_id = ?");
+                $count_cart_item->execute([$user_id]);
+                $total_cart_items = $count_cart_item->rowCount();
+            } catch (PDOException $e) {
+                error_log('Cart count unavailable: ' . $e->getMessage());
+            }
         ?>
             <a href="cart.php"><i class="bx bx-cart"></i><sup><?= $total_cart_items; ?></sup></a>
             <div class="fa-solid fa-user" id="user-btn"></div>
