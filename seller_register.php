@@ -17,8 +17,9 @@
             <form action="" method="post" enctype="multipart/form-data" class="register">
             <?php
 
-            include("./connect.php");
+            
             if(isset($_POST['submit'])){
+            require_once __DIR__ . '/connect.php';
             $id = unique_id();
             $name = $_POST['name'];
         
