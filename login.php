@@ -17,7 +17,7 @@
         $row = $select_user->fetch(PDO::FETCH_ASSOC);
        
         if($select_user->rowCount() > 0){
-            setcookie('user_id', $row['id'], time() + 60*60*24*30);
+            setcookie('user_id', $row['user_id'], time() + 60*60*24*30);
             header('location:home.php');
         }else{
             $warning_msg[] = 'incorrect email or password';

@@ -10,7 +10,6 @@
  
     if (isset($_POST['submit'])) {
         try {
-            $id = unique_id();
             $name = $_POST['name'];
             $email = $_POST['email'];
             $password = $_POST['password'];
@@ -28,9 +27,9 @@
                 $warning_msg[] = 'Confirm password does not match.';
             } else {
                 $insert_user = $conn->prepare(
-                    'INSERT INTO users (id, name, email, password, image) VALUES (?, ?, ?, ?, ?)'
+                    'INSERT INTO users (username, email, password, profile_picture, role) VALUES (?, ?, ?, ?, ?)'
                 );
-                $insert_user->execute([$id, $name, $email, $cpass, $image]);
+                $insert_user->execute([$name, $email, $cpass, $image, 'participant']);
                 if (!move_uploaded_file($image_tmp_name, $image_folder)) {
                     error_log('Registration succeeded but profile image upload failed.');
                 }
