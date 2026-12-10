@@ -1,19 +1,20 @@
 <?php
-
-   $host = 'localhost';
-   $db_name = 'icecream';
-   $user_name = 'root';
-   $user_password = '';
+   $host = 'db.fr-roub1.bengt.wasmernet.com';
+   $db_name = 'db_c51ef939';
+   $user_name = 'user_b108b3f1';
+   $user_password = 'pw_8pyAmSdJRSzGwx192BZdY1tAhNa5CgEX';
    
    try {
-    $conn = new PDO("mysql:host=$host;dbname=$db_name", $user_name, $user_password);
-    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $conn = new PDO(
+        "mysql:host=$host;dbname=$db_name;charset=utf8mb4",
+        $user_name,
+        $user_password,
+        [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+    );
     } catch (PDOException $e) {
-    die("Connection failed: " . $e->getMessage());
-    }
-
-    if(!$conn){
-        echo "connected";
+    error_log('Database connection failed: ' . $e->getMessage());
+    http_response_code(500);
+    exit('Database connection failed. Please try again later.');
     }
 
     function unique_id(){
@@ -25,6 +26,4 @@
         }
         return $randomString;
     }
-
-   
 ?>
