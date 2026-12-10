@@ -5,7 +5,7 @@
         $seller_id = $_COOKIE['seller_id'];
     }else{
         $seller_id = '';
-        header('location:login.php');
+        header('location:admin_login.php');
     }
 
     $select_products = $conn->prepare("SELECT * FROM product where seller_id = ?");

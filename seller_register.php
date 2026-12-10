@@ -66,7 +66,7 @@
                 echo "<div class= 'message'>
                 <p>Register Successfully !</p>
                 </div> <br>";
-                echo "<a href='login.php'><button class='btn'>Login Now</button></a>";
+                echo "<a href='admin_login.php'><button class='btn'>Login Now</button></a>";
             }
         }
 
@@ -100,7 +100,7 @@
                     <p>Profile</p><span>*</span>
                     <input type="file" name="image" accept="image/*" required class="box">
                 </div>
-                <p class="link">Already have an account? <a href="login.php">Login Now</a> </p>
+                <p class="link">Already have an account? <a href="admin_login.php">Login Now</a> </p>
                 <div class="btn-between">
                     <input type="submit" name="submit" id="input" value="Register" class="btn">
                     <input type="reset" name="reset" id="input" value="Clear" class="btn">

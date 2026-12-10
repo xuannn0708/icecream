@@ -8,21 +8,36 @@
        
     }
  
-    if(isset($_POST['submit'])){
-   
+    if (isset($_POST['submit'])) {
         $email = $_POST['email'];
         $password = $_POST['password'];
-        $select_user = $conn->prepare("SELECT * FROM users WHERE email = ? AND password = ?");
-        $select_user->execute([$email, $password]);
-        $row = $select_user->fetch(PDO::FETCH_ASSOC);
-       
-        if($select_user->rowCount() > 0){
-            setcookie('user_id', $row['user_id'], time() + 60*60*24*30);
-            header('location:home.php');
-        }else{
-            $warning_msg[] = 'incorrect email or password';
+
+        try {
+            $select_user = $conn->prepare('SELECT * FROM users WHERE email = ? AND password = ?');
+            $select_user->execute([$email, $password]);
+            $user = $select_user->fetch(PDO::FETCH_ASSOC);
+
+            if ($user) {
+                setcookie('user_id', $user['user_id'], time() + 60 * 60 * 24 * 30, '/');
+                header('Location: home.php');
+                exit;
+            }
+
+            $select_seller = $conn->prepare('SELECT * FROM sellers WHERE email = ? AND password = ?');
+            $select_seller->execute([$email, $password]);
+            $seller = $select_seller->fetch(PDO::FETCH_ASSOC);
+
+            if ($seller) {
+                setcookie('seller_id', $seller['id'], time() + 60 * 60 * 24 * 30, '/');
+                header('Location: dashboard.php');
+                exit;
+            }
+
+            $warning_msg[] = 'Incorrect email or password.';
+        } catch (PDOException $e) {
+            error_log('Login failed: ' . $e->getMessage());
+            $warning_msg[] = 'Login is unavailable. Check the database setup.';
         }
- 
     }
 ?>
  

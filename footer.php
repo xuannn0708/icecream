@@ -55,7 +55,7 @@
                 <i class="bx bxl-twitter"> </i>
                 <i class="bx bxl-instagram"> </i>
                 <i class="bx bxl-linkedin"> </i>
-                <a href="../admin/login.php"><h3>Become A Seller</h3></a>
+                <a href="admin_login.php"><h3>Become A Seller</h3></a>
 
                 </div>
     </div>
