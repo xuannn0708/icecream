@@ -1,4 +1,5 @@
 # Tasty Ice-Cream Shop
+<img width="1913" height="906" alt="image" src="https://github.com/user-attachments/assets/8743bd2f-b56e-4dc9-9de3-9349fbada819" />
 
 Tasty Ice-Cream is a PHP and MySQL storefront for browsing and ordering ice cream. Customers can create accounts, browse active products, add items to a cart or wishlist, place orders, manage their profile, and send messages. Sellers can sign in to manage products and orders through the dashboard.
 
